@@ -1,0 +1,8 @@
+{
+"name":"Society Pro Manager",
+"short_name":"Society",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#ffffff",
+"theme_color":"#4CAF50"
+}
